@@ -1,0 +1,283 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 20% 15%, rgba(251, 113, 133, 0.22), transparent 45%),
+    radial-gradient(circle at 80% 20%, rgba(251, 191, 36, 0.18), transparent 45%),
+    radial-gradient(circle at 50% 85%, rgba(167, 139, 250, 0.16), transparent 55%),
+    linear-gradient(160deg, #1b1325 0%, #121829 55%, #0b0f19 100%);
+  color: #fff8f5;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Brillos suaves de fondo */
+.plushie-bg-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(2px 2px at 12% 28%, rgba(255, 241, 242, 0.55), transparent),
+    radial-gradient(2px 2px at 28% 72%, rgba(253, 230, 138, 0.5), transparent),
+    radial-gradient(2.5px 2.5px at 76% 32%, rgba(255, 241, 242, 0.5), transparent),
+    radial-gradient(2px 2px at 88% 68%, rgba(249, 168, 212, 0.45), transparent),
+    radial-gradient(1.5px 1.5px at 54% 14%, rgba(255, 255, 255, 0.45), transparent);
+  z-index: 0;
+}
+
+.plushie-page {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  padding: 20px 16px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+
+.plushie-topbar {
+  width: 100%;
+  max-width: 540px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.plushie-back {
+  color: #ffe4e6;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 241, 242, 0.08);
+  border: 1px solid rgba(253, 164, 175, 0.25);
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.plushie-back:hover {
+  background: rgba(255, 241, 242, 0.15);
+  transform: translateX(-2px);
+}
+
+.plushie-badge {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #fde68a;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(251, 191, 36, 0.12);
+  border: 1px solid rgba(251, 191, 36, 0.3);
+}
+
+.plushie-header {
+  text-align: center;
+  max-width: 520px;
+  margin: 2px auto 0;
+}
+
+.plushie-title {
+  margin: 0;
+  font-size: clamp(1.45rem, 4vw, 1.9rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: linear-gradient(90deg, #fff1f2 0%, #fde68a 55%, #fbcfe8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.plushie-subtitle {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: rgba(255, 241, 242, 0.75);
+}
+
+.plushie-stage {
+  display: grid;
+  gap: 16px;
+  width: 100%;
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+.plushie-character {
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  border: none;
+  background: radial-gradient(circle, rgba(251, 113, 133, 0.22) 0%, rgba(251, 191, 36, 0.08) 45%, transparent 72%);
+  padding: 18px 24px;
+  margin: 0 auto;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: center bottom;
+}
+
+.plushie-character img,
+.plushie-character svg,
+.plushie-placeholder {
+  max-width: 230px;
+  max-height: 230px;
+  display: block;
+  user-select: none;
+  -webkit-user-drag: none;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.45));
+}
+
+.plushie-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 28px 34px;
+  border-radius: 26px;
+  border: 1.5px dashed rgba(253, 164, 175, 0.45);
+  background: rgba(255, 241, 242, 0.06);
+  color: #ffe4e6;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.plushie-placeholder-icon {
+  font-size: 1.8rem;
+}
+
+/* Estado 1: Reposo suave */
+.plushie-character.is-idle {
+  animation: plushieIdle 3.2s ease-in-out infinite;
+}
+
+/* Estado 2: Apachurrado / hablando */
+.plushie-character.is-pressed {
+  animation: plushieSquish 0.55s cubic-bezier(0.22, 1.25, 0.36, 1);
+}
+
+@keyframes plushieIdle {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  50% { transform: translateY(-5px) scale(1.015, 0.985); }
+}
+
+@keyframes plushieSquish {
+  0% { transform: scale(1, 1); }
+  25% { transform: scale(1.13, 0.85) translateY(4px); }
+  60% { transform: scale(0.95, 1.07) translateY(-7px); }
+  100% { transform: scale(1, 1) translateY(0); }
+}
+
+.plushie-panel {
+  background: rgba(26, 20, 38, 0.78);
+  border: 1px solid rgba(253, 164, 175, 0.22);
+  backdrop-filter: blur(14px);
+  border-radius: 24px;
+  padding: 16px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+}
+
+.plushie-panel-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.plushie-current-lang {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #fde68a;
+}
+
+.plushie-random-btn {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  background: linear-gradient(135deg, rgba(251, 191, 36, 0.24), rgba(244, 63, 94, 0.2));
+  color: #fffbeb;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 0.83rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.plushie-random-btn:hover {
+  transform: translateY(-1px);
+  background: linear-gradient(135deg, rgba(251, 191, 36, 0.35), rgba(244, 63, 94, 0.3));
+}
+
+.plushie-search {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(253, 164, 175, 0.2);
+  background: rgba(15, 12, 24, 0.72);
+  color: #fff8f5;
+  font-size: 0.88rem;
+  margin-bottom: 12px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.plushie-search:focus {
+  border-color: rgba(251, 113, 133, 0.65);
+}
+
+.plushie-search::placeholder {
+  color: rgba(255, 241, 242, 0.45);
+}
+
+.plushie-lang-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  max-height: 175px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.plushie-lang-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.plushie-lang-list::-webkit-scrollbar-thumb {
+  background: rgba(253, 164, 175, 0.28);
+  border-radius: 999px;
+}
+
+.plushie-chip {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  border: 1px solid rgba(255, 241, 242, 0.12);
+  background: rgba(255, 255, 255, 0.06);
+  color: #f8fafc;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.plushie-chip:hover {
+  background: rgba(251, 113, 133, 0.16);
+  border-color: rgba(251, 113, 133, 0.4);
+}
+
+.plushie-chip.is-active {
+  background: rgba(244, 63, 94, 0.32);
+  border-color: rgba(251, 113, 133, 0.8);
+  color: #fff1f2;
+  font-weight: 600;
+  box-shadow: 0 0 14px rgba(244, 63, 94, 0.25);
+}

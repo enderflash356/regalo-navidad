@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Día 42 · Plushie en 100 idiomas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="plushie-bg-glow" aria-hidden="true"></div>
+
+  <main class="plushie-page">
+    <div class="plushie-topbar">
+      <a href="../calendar.html" class="plushie-back">← Volver al calendario</a>
+      <span class="plushie-badge">100 idiomas · Día 42</span>
+    </div>
+
+    <header class="plushie-header">
+      <h1 class="plushie-title">Toca al plushie ✨</h1>
+      <p class="plushie-subtitle">Elige un idioma o deja uno al azar :p</p>
+    </header>
+
+    <div class="plushie-stage" id="plushieStage">
+      <!-- Pon aquí tu dibujo cuando lo tengas: <img src="../media/plushie/dibujo.png" alt="Plushie" /> -->
+      <button
+        type="button"
+        class="plushie-character is-idle"
+        id="plushieBtn"
+        aria-label="Presionar peluche para escuchar te amo"
+      >
+        <div class="plushie-placeholder">
+          <span class="plushie-placeholder-icon">🐾</span>
+          <span>Tu dibujo aquí</span>
+        </div>
+      </button>
+
+      <div class="plushie-panel">
+        <div class="plushie-panel-top">
+          <span class="plushie-current-lang" id="plushieCurrentLang">Cargando...</span>
+          <button type="button" class="plushie-random-btn" id="plushieRandomBtn">🎲 Aleatorio</button>
+        </div>
+
+        <input
+          type="text"
+          class="plushie-search"
+          id="plushieSearch"
+          placeholder="Buscar idioma (ej. japonés, coreano, k'iche')..."
+          autocomplete="off"
+        />
+
+        <div class="plushie-lang-list" id="plushieLangList"></div>
+      </div>
+
+      <audio id="plushieAudioPlayer" preload="none"></audio>
+    </div>
+  </main>
+
+  <script src="plushie.js"></script>
+</body>
+</html>
