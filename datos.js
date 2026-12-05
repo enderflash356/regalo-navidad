@@ -327,7 +327,7 @@ const adventDaysData = [
         "day": 36,
         "date": "2026-12-06",
         "title": "Dia 36: ",
-        "content": "",
+        "content": "Void",
         "type": "text",
         "textColor": "#e2e8f0",
         "mediaUrl": ""
