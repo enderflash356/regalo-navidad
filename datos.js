@@ -335,20 +335,20 @@ const adventDaysData = [
     {
         "day": 37,
         "date": "2026-12-07",
-        "title": "Dia 37: ",
-        "content": "",
-        "type": "text",
+        "title": "Dia 37: Gracias por hacer que me quedara",
+        "content": "Esta historia creo que ya te la sabias pero, quiero recordartela un poco y darte más detalles jeje",
+        "type": "audio",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/WhatsApp Ptt 2026-12-05 at 2.08.53 PM.ogg"
     },
     {
         "day": 38,
         "date": "2026-12-08",
-        "title": "Dia 38: ",
-        "content": "",
-        "type": "text",
+        "title": "Dia 38: Un pequeño edit mio je...",
+        "content": "No se, queria hacer poses farmeadoras de aura pero ya tu ves que me salio medio raro.... igual, ahi tienes videos mios je",
+        "type": "video",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/ali bleh.mp4"
     },
     {
         "day": 39,
