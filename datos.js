@@ -353,11 +353,11 @@ const adventDaysData = [
     {
         "day": 39,
         "date": "2026-12-09",
-        "title": "Dia 39: ",
-        "content": "",
-        "type": "text",
+        "title": "Dia 39: Besitos para ti muejeje ",
+        "content": "Un video de besitos para ti jejejej (si ya se, no soy un edit de tiktok xd)",
+        "type": "video",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/WhatsApp Video 2026-12-08 at 2.53.16 PM.mp4"
     },
     {
         "day": 40,
