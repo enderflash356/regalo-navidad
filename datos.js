@@ -362,11 +362,11 @@ const adventDaysData = [
     {
         "day": 40,
         "date": "2026-12-10",
-        "title": "Dia 40: ",
-        "content": "",
-        "type": "text",
+        "title": "Dia 40: Un video mio en el trabajo bleh",
+        "content": "Pues, un video mio ahi trabajando y mostrandote o diciendote cositas random bleh, no se bleh",
+        "type": "video",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/WhatsApp Video 2026-12-09 at 4.21.44 PM.mp4"
     },
     {
         "day": 41,
