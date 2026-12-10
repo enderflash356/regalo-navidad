@@ -381,10 +381,10 @@ const adventDaysData = [
         "day": 42,
         "date": "2026-12-12",
         "title": "Dia 42: Dos meses juntos :3",
-        "content": "",
-        "type": "text",
+        "content": "HOOOOOOY, CUMPLIDOS DOS MESES JUNTOS YEIII!!!! Es por eso que el dia de hoy te quiero obsequiar este 'plushie' que basicamente contiene 100 audios mios en diferentes idiomas diciendote te amo... por si algun dia quieres oirme decirlo, cada audio va con mucho cariño y pensandote en como te amo y estoy agradecido de tenerte, te amo si? mwahhh <3",
+        "type": "plushie",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "plushie/index.html"
     },
     {
         "day": 43,

@@ -21,17 +21,18 @@
     </header>
 
     <div class="plushie-stage" id="plushieStage">
-      <!-- Pon aquí tu dibujo cuando lo tengas: <img src="../media/plushie/dibujo.png" alt="Plushie" /> -->
       <button
         type="button"
         class="plushie-character is-idle"
         id="plushieBtn"
         aria-label="Presionar peluche para escuchar te amo"
       >
-        <div class="plushie-placeholder">
-          <span class="plushie-placeholder-icon">🐾</span>
-          <span>Tu dibujo aquí</span>
-        </div>
+        <img
+          id="plushieSprite"
+          src="img/plushie-idle.png"
+          alt="Plushie interactivo"
+          style="width: 100%; height: 100%; object-fit: contain; display: block;"
+        />
       </button>
 
       <div class="plushie-panel">

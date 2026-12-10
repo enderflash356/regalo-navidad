@@ -828,6 +828,21 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
         }
 
+        if (item.type === 'plushie' || Number(item.day) === 42) {
+            const plushieUrl = (item.mediaUrl && item.mediaUrl.trim() !== '') ? item.mediaUrl.trim() : 'plushie/index.html';
+            modalMedia.innerHTML += `
+                <div style="margin-top: 14px; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+                    <a href="${plushieUrl}" target="_blank" rel="noopener noreferrer"
+                       style="display: inline-block; background: linear-gradient(135deg, #f43f5e, #ec4899); color: #ffffff; text-decoration: none; padding: 12px 22px; border-radius: 14px; font-weight: bold; font-size: 0.95rem; box-shadow: 0 8px 20px rgba(244, 63, 94, 0.35);">
+                        🧸 Abrir Plushie (100 idiomas) ✨
+                    </a>
+                </div>
+            `;
+            syncSunflowerModal(item);
+            if (modal) modal.classList.add('active');
+            return;
+        }
+
         const flap = document.createElement('div');
         flap.classList.add('envelope-header');
         modalMedia.appendChild(flap);
