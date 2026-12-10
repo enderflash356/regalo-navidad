@@ -371,11 +371,11 @@ const adventDaysData = [
     {
         "day": 41,
         "date": "2026-12-11",
-        "title": "Dia 41: ",
-        "content": "",
-        "type": "text",
+        "title": "Dia 41: Una canción para ti",
+        "content": "Esta canción me recuerda mucho a ti asi que quise probar cantarla yo... y si, ya se, canto mal je... pero hice el intento bleh",
+        "type": "audio",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/bleh regalo.mp3"
     },
     {
         "day": 42,
