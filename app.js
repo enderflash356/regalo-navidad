@@ -338,6 +338,126 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(() => emoji.remove(), 1200);
     }
 
+    function launchTwoMonthsCelebration() {
+        // Destello dorado central al abrir
+        const flash = document.createElement('div');
+        flash.style.cssText = `
+            position: fixed;
+            left: 50%;
+            top: 50%;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255,255,255,0.95) 0%, rgba(251,191,36,0.75) 45%, rgba(244,63,94,0) 75%);
+            transform: translate(-50%, -50%) scale(0.4);
+            pointer-events: none;
+            z-index: 99998;
+            opacity: 1;
+            transition: transform 650ms cubic-bezier(0.16, 1, 0.3, 1), opacity 650ms ease-out;
+        `;
+        document.body.appendChild(flash);
+
+        requestAnimationFrame(() => {
+            flash.style.transform = 'translate(-50%, -50%) scale(16)';
+            flash.style.opacity = '0';
+        });
+        setTimeout(() => flash.remove(), 700);
+
+        // Insignia flotante de 2 meses juntos
+        const badge = document.createElement('div');
+        badge.textContent = '🎉 ¡2 meses juntos! 🎉';
+        badge.style.cssText = `
+            position: fixed;
+            top: 12%;
+            left: 50%;
+            transform: translate(-50%, 10px) scale(0.92);
+            background: linear-gradient(135deg, rgba(244, 63, 94, 0.95), rgba(236, 72, 153, 0.95));
+            color: #ffffff;
+            padding: 10px 22px;
+            border-radius: 999px;
+            font-weight: 800;
+            font-size: 1rem;
+            letter-spacing: 0.3px;
+            box-shadow: 0 10px 28px rgba(244, 63, 94, 0.45), 0 0 18px rgba(251, 191, 36, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            pointer-events: none;
+            z-index: 100000;
+            opacity: 0;
+            transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1), opacity 420ms ease;
+        `;
+        document.body.appendChild(badge);
+
+        requestAnimationFrame(() => {
+            badge.style.opacity = '1';
+            badge.style.transform = 'translate(-50%, 0) scale(1)';
+        });
+
+        setTimeout(() => {
+            badge.style.opacity = '0';
+            badge.style.transform = 'translate(-50%, -18px) scale(0.96)';
+        }, 2100);
+
+        setTimeout(() => badge.remove(), 2600);
+
+        // Confeti doble
+        if (typeof confetti === 'function') {
+            confetti({
+                particleCount: 95,
+                spread: 95,
+                origin: { y: 0.65 },
+                colors: ['#f43f5e', '#ec4899', '#fbbf24', '#38bdf8', '#ffffff']
+            });
+
+            setTimeout(() => {
+                confetti({
+                    particleCount: 55,
+                    angle: 60,
+                    spread: 70,
+                    origin: { x: 0.15, y: 0.7 },
+                    colors: ['#f43f5e', '#fbbf24', '#f9a8d4']
+                });
+                confetti({
+                    particleCount: 55,
+                    angle: 120,
+                    spread: 70,
+                    origin: { x: 0.85, y: 0.7 },
+                    colors: ['#f43f5e', '#fbbf24', '#f9a8d4']
+                });
+            }, 220);
+        }
+
+        // Globitos, estrellitas y corazones
+        const icons = ['🎈', '✨', '⭐', '🎈', '💖'];
+        for (let i = 0; i < 18; i++) {
+            setTimeout(() => {
+                const el = document.createElement('span');
+                el.textContent = icons[Math.floor(Math.random() * icons.length)];
+                const leftPos = 8 + Math.random() * 84;
+                const duration = 2200 + Math.random() * 1400;
+                const drift = (Math.random() - 0.5) * 90;
+
+                el.style.cssText = `
+                    position: fixed;
+                    bottom: -36px;
+                    left: ${leftPos}vw;
+                    font-size: ${1.3 + Math.random() * 1.1}rem;
+                    pointer-events: none;
+                    z-index: 99999;
+                    transition: transform ${duration}ms cubic-bezier(0.22, 1, 0.36, 1), opacity ${duration}ms ease-out;
+                    opacity: 1;
+                `;
+                document.body.appendChild(el);
+
+                requestAnimationFrame(() => {
+                    el.style.transform = `translate(${drift}px, -88vh) rotate(${(Math.random() - 0.5) * 35}deg)`;
+                    el.style.opacity = '0';
+                });
+
+                setTimeout(() => el.remove(), duration + 100);
+            }, i * 85);
+        }
+    }
+
     function showLovePopup(title, gifList) {
         if (!lovePopup) return;
         lovePopupTitle.textContent = title;
@@ -526,6 +646,9 @@ document.addEventListener('DOMContentLoaded', () => {
                             origin: { y: 0.6 }, 
                             colors: ['#f43f5e', '#fbbf24', '#ffffff'] 
                         });
+                    }
+                    if (Number(item.day) === 42) {
+                        launchTwoMonthsCelebration();
                     }
                     setTimeout(() => card.classList.remove('opening'), 500);
 
