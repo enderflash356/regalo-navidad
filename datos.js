@@ -389,17 +389,17 @@ const adventDaysData = [
     {
         "day": 43,
         "date": "2026-12-13",
-        "title": "Dia 43: ",
-        "content": "",
-        "type": "text",
+        "title": "Dia 43: Un poema en japones para ti :p",
+        "content": "Me gusta mucho el japones, al igual que me mega encantas tu, asi que te dedico un poema en japones para :3 (te pase la transcripcion en español en discord jeje)",
+        "type": "audio",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/Regalo 43.ogg"
     },
     {
         "day": 44,
         "date": "2026-12-14",
-        "title": "Dia 44: ",
-        "content": "",
+        "title": "Dia 44: Videos mostrandote cosas de mi cuarto bleh",
+        "content": "Este regalo estara vacio porque no me deja subir el video aqui porque es muy pesado buuu, pero ya tienes los videos en discord :p",
         "type": "text",
         "textColor": "#e2e8f0",
         "mediaUrl": ""
@@ -407,71 +407,71 @@ const adventDaysData = [
     {
         "day": 45,
         "date": "2026-12-15",
-        "title": "Dia 45: ",
-        "content": "",
-        "type": "text",
+        "title": "Dia 45: Eres perfecta",
+        "content": "Un pequeño poema de todo lo que me encanta de ti, para mi eres perfecta asi como eres, sigue siendo tu misma, eres maravillosa, hermosa, encantadora y la mejor!!! :3",
+        "type": "audio",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/regalo 45 bleh.ogg"
     },
     {
         "day": 46,
         "date": "2026-12-16",
-        "title": "Dia 46: ",
-        "content": "",
-        "type": "text",
+        "title": "Dia 46: Eres una buena chica :3",
+        "content": "Quiero decirte la buena chica que eres por seguir aqui, ser tu misma y por muchas cosas más :3",
+        "type": "audio",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/Regalo 46.mp3"
     },
     {
         "day": 47,
         "date": "2026-12-17",
-        "title": "Dia 47: ",
-        "content": "",
-        "type": "text",
+        "title": "Dia 47: Mi promesa hacia ti <3",
+        "content": "Te hice una promesa y quiero recalcarla, te amo mucho amore, es nuestra promesa si? Yo pienso hacerla realidad no importa que, y se que tu tambien buscaras hacer realidad nuestra promesa, te amo si? :p",
+        "type": "audio",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/Regalo 47.mp3"
     },
     {
         "day": 48,
         "date": "2026-12-18",
-        "title": "Dia 48: ",
-        "content": "",
-        "type": "text",
+        "title": "Dia 48: Una canción de mi pais para ti :p",
+        "content": "Hace un tiempo te dije que te iba a dedicar luna de xelaju, y aqui la tienes, para mi luna de xelaju que alumbra mis noches oscuras ><",
+        "type": "audio",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/Regalo 48.mp3"
     },
     {
         "day": 49,
         "date": "2026-12-19",
-        "title": "Dia 49: ",
-        "content": "",
-        "type": "text",
+        "title": "Dia 49: Una canción de esperon",
+        "content": "Te quiero dedicar una de las canciones de esperon que más me gustan y que me recuerda a nosotros, te amo muchoooooooo",
+        "type": "audio",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/Regalo 49.opus"
     },
     {
         "day": 50,
         "date": "2026-12-20",
-        "title": "Dia 50: ",
-        "content": "",
-        "type": "text",
+        "title": "Dia 50: Otra cancion de esperon jeje",
+        "content": "Esta es otra cancion que me recuerda a nosotros y te la quiza cantar je... te amo mucho mucho mwahhhh",
+        "type": "audio",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/Regalo 50.opus"
     },
     {
         "day": 51,
         "date": "2026-12-21",
-        "title": "Dia 51: ",
-        "content": "",
-        "type": "text",
+        "title": "Dia 51: Una cosa que me encanta de ti ><",
+        "content": "Aqui en este audio te cuento una de las cosas que me gustan de ti y que aprecio mucho sisisisi, te amo te amooooo :3",
+        "type": "audio",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/Regalo 51.opus"
     },
     {
         "day": 52,
         "date": "2026-12-22",
-        "title": "Dia 52: ",
-        "content": "",
+        "title": "Dia 52: Algo jeje",
+        "content": "Aun no esta completo bleh...",
         "type": "text",
         "textColor": "#e2e8f0",
         "mediaUrl": ""
@@ -479,8 +479,8 @@ const adventDaysData = [
     {
         "day": 53,
         "date": "2026-12-23",
-        "title": "Dia 53: ",
-        "content": "",
+        "title": "Dia 53: Tengo un audio para ti jeje...",
+        "content": "Okay, tengo un audio para ti, pero para obtenerlo tienes que responderme esta pregunta en discord: 'hay algo que amo de la naturaleza, que es?'' ",
         "type": "text",
         "textColor": "#e2e8f0",
         "mediaUrl": ""
