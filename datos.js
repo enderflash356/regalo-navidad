@@ -488,11 +488,11 @@ const adventDaysData = [
     {
         "day": 54,
         "date": "2026-12-24",
-        "title": "Dia 54: ",
-        "content": "",
-        "type": "text",
+        "title": "Dia 54: Mis deseos de navidad para cumplirlos juntos",
+        "content": "Un pequeño video en el que te cuento que cosas quiero hacer contigo en navidad para cuando estemos juntos ><",
+        "type": "video",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/regalo 54.mp4"
     },
     {
         "day": 55,
