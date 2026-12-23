@@ -470,11 +470,11 @@ const adventDaysData = [
     {
         "day": 52,
         "date": "2026-12-22",
-        "title": "Dia 52: Algo jeje",
-        "content": "Aun no esta completo bleh...",
-        "type": "text",
+        "title": "Dia 52: Un girasol para ti",
+        "content": "Te hice un pequeño girasol para ti porque se que te gustan mucho, te lo guardare para cuando nos veamos sisi, te amoooo",
+        "type": "image",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/regalo 52.jpeg"
     },
     {
         "day": 53,
