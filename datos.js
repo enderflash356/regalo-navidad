@@ -498,9 +498,9 @@ const adventDaysData = [
         "day": 55,
         "date": "2026-12-25",
         "title": "Dia 55: Una canción para el amor de mi vida",
-        "content": "Esta, es una canción que me tomo bastante tiempo hacerla je... pero queria mostrarte que tanto te amo con ella.... mi amada, te amo <3",
+        "content": "Esta, es una canción que me tomo bastante tiempo hacerla je... pero queria mostrarte que tanto te amo con ella.... mi amada, te amo <3 (perdoname si canto feo.... no soy muy buen cantante 💔",
         "type": "audio",
         "textColor": "#e2e8f0",
-        "mediaUrl": ""
+        "mediaUrl": "media/Cancion regalo jeje.mp3"
     }
 ];
